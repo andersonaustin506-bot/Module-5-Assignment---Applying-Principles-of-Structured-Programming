@@ -1,0 +1,20 @@
+Jeopardy game plan
+My role is the moderator with one player
+
+The total questions for this game will be 5, all of which are single-answer
+Time per the question will be 30 seconds
+The starting score for all players will be 0, and question values will be 100 each, like the normal game
+Answers to questions must be phrased as a question, like in the show, it has "what is X?"
+
+The code setup askQuestion module (repeated each turn)
+I'll show the category and value of every clue
+Get the player's answer within the time given
+If they are correct -> score += value else -> score = value that could be 0 if choose one subtract with no change.
+Something to reveal the answer that's correct at ("what is X?")
+Something to decrease the remaining questions by 1
+
+Loop
+Repeat askQuestion while remaining > 0 (i.e., questions left)
+
+The end of the game
+This will display the final score and a short message like ("game over")
